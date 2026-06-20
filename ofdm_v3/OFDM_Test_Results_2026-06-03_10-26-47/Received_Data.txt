@@ -1,0 +1,57 @@
+OFDM Metin İletim ve Performans Testi - 2026-06-03_10-26-47
+----------------------------------------------------------
+[Frame 001/2000] | FRAME BER: 6.33e-03 | CFO: -343.4 Hz | Metin: XELLO!KfDM 8 0JHELLO _GDM 001
+[Frame 002/2000] | FRAME BER: 2.44e-03 | CFO: -342.8 Hz | Metin: XELLO OFDM 002
+[Frame 003/2000] | FRAME BER: 3.44e-03 | CFO: -344.4 Hz | Metin: XEMLO KFDM 0 0
+HELLO OFDM 003
+[Frame 004/2000] | FRAME BER: 8.32e-02 | CFO: -336.1 Hz | Metin: HDL\o(OFDM 004
+[Frame 005/2000] | FRAME BER: 6.93e-02 | CFO: -348.2 Hz | Metin: XEMLO![nE 005
+[Frame 006/2000] | FRAME BER: 5.41e-02 | CFO: -335.8 Hz | Metin: HdLLo(NFDM 006
+[Frame 007/2000] | FRAME BER: 1.49e-02 | CFO: -339.4 Hz | Metin: HELLO MFDM 007
+[Frame 008/2000] | FRAME BER: 3.67e-03 | CFO: -342.4 Hz | Metin: HELLO OFM 008
+[Frame 009/2000] | FRAME BER: 1.62e-01 | CFO: -326.0 Hz | Metin: Jl\|OxLG 009
+[Frame 010/2000] | FRAME BER: 1.55e-01 | CFO: -326.4 Hz | Metin: Jl\\OxLG 010
+[Frame 011/2000] | FRAME BER: 9.00e-02 | CFO: -336.7 Hz | Metin: JaL\G NCDM 011
+[Frame 012/2000] | FRAME BER: 4.16e-02 | CFO: -344.8 Hz | Metin: XELO!KFE 012
+[Frame 013/2000] | FRAME BER: 2.51e-02 | CFO: -345.1 Hz | Metin: XEMLO!KFM 013
+[Frame 014/2000] | FRAME BER: 8.66e-02 | CFO: -334.6 Hz | Metin: H`L\O LGDM 014
+[Frame 015/2000] | FRAME BER: 6.43e-02 | CFO: -336.4 Hz | Metin: HdDLO(MFDM 015
+[Frame 016/2000] | FRAME BER: 3.13e-02 | CFO: -335.9 Hz | Metin: HEDLO OFDM 0
+HELLO OFDM 016
+[Frame 017/2000] | FRAME BER: 4.83e-02 | CFO: -344.5 Hz | Metin: XEMLO!KFM 017
+[Frame 018/2000] | FRAME BER: 7.99e-02 | CFO: -331.3 Hz | Metin: HdL\OhLGD] 018
+[Frame 019/2000] | FRAME BER: 1.47e-02 | CFO: -339.5 Hz | Metin: HELLO OFDM 019
+[Frame 020/2000] | FRAME BER: 3.44e-03 | CFO: -341.9 Hz | Metin: HELLO OFDM 020
+[Frame 021/2000] | FRAME BER: 5.22e-03 | CFO: -341.7 Hz | Metin: XELLO _NLM 021
+[Frame 022/2000] | FRAME BER: 9.11e-03 | CFO: -339.2 Hz | Metin: XELLO(OFDM 022
+[Frame 023/2000] | FRAME BER: 1.34e-01 | CFO: -334.8 Hz | Metin: H`LDO(NCDM 023
+[Frame 024/2000] | FRAME BER: 7.89e-03 | CFO: -340.0 Hz | Metin: HELLO _FDE 024
+[Frame 025/2000] | FRAME BER: 1.46e-01 | CFO: -326.9 Hz | Metin: Jl\\OxLGD_ 025
+[Frame 026/2000] | FRAME BER: 1.66e-01 | CFO: -324.9 Hz | Metin: Nd\|OxLG 026
+[Frame 027/2000] | FRAME BER: 3.01e-02 | CFO: -344.3 Hz | Metin: HEMLO!OFDM 027
+[Frame 028/2000] | FRAME BER: 2.00e-03 | CFO: -342.4 Hz | Metin: HELLO OFDM 028
+[Frame 029/2000] | FRAME BER: 9.62e-02 | CFO: -331.5 Hz | Metin: JlL\O(NGD_ 029
+[Frame 030/2000] | FRAME BER: 1.81e-02 | CFO: -343.9 Hz | Metin: XEMMO KfLM$0 0JHDMLM OFEM 030
+[Frame 031/2000] | FRAME BER: 1.21e-01 | CFO: -333.2 Hz | Metin: HDLLO NGDM 031
+[Frame 032/2000] | FRAME BER: 1.42e-01 | CFO: -325.8 Hz | Metin: Jd\\OhLGD_ 032
+[Frame 033/2000] | FRAME BER: 1.27e-01 | CFO: -328.9 Hz | Metin: Jd\TOhLGD_ 033
+[Frame 034/2000] | FRAME BER: 6.73e-02 | CFO: -332.3 Hz | Metin: JdL\OhMGD_ 034
+[Frame 035/2000] | FRAME BER: 1.53e-01 | CFO: -327.0 Hz | Metin: Nd\\OxLGD 035
+[Frame 036/2000] | FRAME BER: 1.92e-01 | CFO: -323.2 Hz | Metin: Jl\|OxDG 036
+[Frame 037/2000] | FRAME BER: 7.83e-02 | CFO: -347.9 Hz | Metin: XEMLO![fE 037
+[Frame 038/2000] | FRAME BER: 2.16e-02 | CFO: -344.3 Hz | Metin: XEMLO!KFM$8 4HMMLO OFDO 038
+[Frame 039/2000] | FRAME BER: 2.86e-02 | CFO: -344.7 Hz | Metin: XEMLO!OfM 039
+[Frame 040/2000] | FRAME BER: 1.36e-02 | CFO: -340.4 Hz | Metin: HELLO OFDM 040
+[Frame 041/2000] | FRAME BER: 6.33e-02 | CFO: -337.9 Hz | Metin: HeLLO LBDM 041
+[Frame 042/2000] | FRAME BER: 1.16e-01 | CFO: -330.9 Hz | Metin: JdL\OxLGD_ 042
+[Frame 043/2000] | FRAME BER: 1.96e-02 | CFO: -345.4 Hz | Metin: XELLO!OFM$000JHELLO OGDM 043
+[Frame 044/2000] | FRAME BER: 8.00e-02 | CFO: -348.1 Hz | Metin: xEMLO![fE 044
+[Frame 045/2000] | FRAME BER: 2.78e-03 | CFO: -341.9 Hz | Metin: XEMLO OFDM 045
+[Frame 046/2000] | FRAME BER: 1.33e-03 | CFO: -341.6 Hz | Metin: HELLO OFM 046
+[Frame 047/2000] | FRAME BER: 8.08e-02 | CFO: -348.5 Hz | Metin: XELO!KfM 047
+[Frame 048/2000] | FRAME BER: 1.37e-01 | CFO: -328.1 Hz | Metin: Jd\\OxLGD 048
+[Frame 049/2000] | FRAME BER: 8.44e-03 | CFO: -343.8 Hz | Metin: XEMLO!OFLM$8 0IELLO _FDM 049
+[Frame 050/2000] | FRAME BER: 1.41e-01 | CFO: -330.0 Hz | Metin: Jd\OxLG 050
+[Frame 051/2000] | FRAME BER: 5.93e-02 | CFO: -336.1 Hz | Metin: HdLLO(NGD] p00HE\LO!OFDM 051
+[Frame 052/2000] | FRAME BER: 7.56e-03 | CFO: -339.3 Hz | Metin: HELLO OFDM 052
+[Frame 053/2000] | FRAME BER: 7.36e-02 | CFO: -334.0 Hz | Metin: Jd\LO(LGD_ PpHE\LOaOFLE 053

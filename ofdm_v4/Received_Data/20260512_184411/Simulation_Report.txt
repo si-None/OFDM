@@ -1,0 +1,15 @@
+====== SIMULASYON RAPORU (20260512_184411) ======
+Toplam Analiz Edilen Frame: 3464
+Toplam Bit Sayısı: 10281152
+Ortalama BER (Tüm SNR): 3.62e-02
+
+SNR (dB) | BER
+--------------------\n      0  | 2.12e-01
+      5  | 7.57e-02
+     10  | 1.86e-02
+     15  | 6.42e-03
+     20  | 3.55e-03
+     25  | 2.77e-03
+     30  | 2.49e-03
+     35  | 2.44e-03
+     40  | 2.40e-03

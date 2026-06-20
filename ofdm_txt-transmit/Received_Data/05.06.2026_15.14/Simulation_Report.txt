@@ -1,0 +1,17 @@
+====== OFDM SİSTEM PERFORMANS RAPORU ======
+Tarih/Saat: 05.06.2026_15.14
+Toplam Analiz Edilen Frame: 10000
+Toplam İletilen Bit (Donanım): 14680000
+Toplam Hatalı Bit (Donanım)   : 3399331
+Ortalama BER         : 2.32e-01
+
+SNR (dB) | BER (Sanal AWGN)
+-------------------------
+      0 | 4.59e-01
+      5 | 2.71e-01
+     10 | 2.36e-01
+     15 | 2.32e-01
+     20 | 2.32e-01
+     25 | 2.32e-01
+     30 | 2.32e-01
+     35 | 2.32e-01

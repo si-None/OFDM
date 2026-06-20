@@ -1,0 +1,24 @@
+OFDM SFO Kompanzasyonlu Performans Testi - 2026-06-03_17-10-00
+----------------------------------------------------------
+[Frame 001/2000] | FRAME BER: 5.06e-01 | CFO: -215.6 Hz | Metin: hqi	{x`~ 001
+[Frame 002/2000] | FRAME BER: 0.00e+00 | CFO: -376.6 Hz | Metin: HELLO OFDM 002
+[Frame 003/2000] | FRAME BER: 0.00e+00 | CFO: -370.0 Hz | Metin: HELLO OFDM 003
+[Frame 004/2000] | FRAME BER: 0.00e+00 | CFO: -362.8 Hz | Metin: HELLO OFDM 004
+[Frame 005/2000] | FRAME BER: 0.00e+00 | CFO: -372.2 Hz | Metin: HELLO OFDM 005
+[Frame 006/2000] | FRAME BER: 0.00e+00 | CFO: -357.8 Hz | Metin: HELLO OFDM 006
+[Frame 007/2000] | FRAME BER: 0.00e+00 | CFO: -371.0 Hz | Metin: HELLO OFDM 007
+[Frame 008/2000] | FRAME BER: 0.00e+00 | CFO: -372.0 Hz | Metin: HELLO OFDM 008
+[Frame 009/2000] | FRAME BER: 0.00e+00 | CFO: -364.7 Hz | Metin: HELLO OFDM 009
+[Frame 010/2000] | FRAME BER: 0.00e+00 | CFO: -368.5 Hz | Metin: HELLO OFDM 010
+[Frame 011/2000] | FRAME BER: 0.00e+00 | CFO: -374.1 Hz | Metin: HELLO OFDM 011
+[Frame 012/2000] | FRAME BER: 0.00e+00 | CFO: -369.3 Hz | Metin: HELLO OFDM 012
+[Frame 013/2000] | FRAME BER: 0.00e+00 | CFO: -372.3 Hz | Metin: HELLO OFDM 013
+[Frame 014/2000] | FRAME BER: 0.00e+00 | CFO: -364.1 Hz | Metin: HELLO OFDM 014
+[Frame 015/2000] | FRAME BER: 0.00e+00 | CFO: -364.5 Hz | Metin: HELLO OFDM 015
+[Frame 016/2000] | FRAME BER: 1.23e-02 | CFO: -359.3 Hz | Metin: HELLO OFDM 016
+[Frame 017/2000] | FRAME BER: 0.00e+00 | CFO: -354.3 Hz | Metin: HELLO OFDM 017
+[Frame 018/2000] | FRAME BER: 0.00e+00 | CFO: -377.8 Hz | Metin: HELLO OFDM 018
+[Frame 019/2000] | FRAME BER: 0.00e+00 | CFO: -355.4 Hz | Metin: HELLO OFDM 019
+[Frame 020/2000] | FRAME BER: 0.00e+00 | CFO: -372.0 Hz | Metin: HELLO OFDM 020
+[Frame 021/2000] | FRAME BER: 0.00e+00 | CFO: -363.1 Hz | Metin: HELLO OFDM 021
+[Frame 022/2000] | FRAME BER: 0.00e+00 | CFO: -374.2 Hz | Metin: HELLO OFDM 022
